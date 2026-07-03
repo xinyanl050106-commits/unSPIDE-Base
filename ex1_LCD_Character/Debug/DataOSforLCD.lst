@@ -1,0 +1,245 @@
+Generalplus u'nSP Assembler - Ver. 1.14.15
+              Listing File Has Been Relocated
+                            	//专为任意点显示而存在的代码
+                            	/////-----       图形显示模式	    -----/////
+                            	.define PAINT_COVER		0
+                            	.define PAINT_SET		1
+                            	.define PAINT_CLR		2
+                            	.define PAINT_REV		3
+                            	.define PAINT_RECO		4
+                            	
+00000001                    	.ram
+                            	.external _CurPaintMode			//Painting mode
+                            	.external _Shift_Data_buf//:	.DW 	5	 Dup(0)
+                            	.external _Cover_Data_buf
+00000001 00 00              	.var Data_Add
+00000002 00 00              	.var Num_buf
+00000003 00 00              	.var Cover_Mask
+00000004 00 00              	.var Bit_Num
+                            	
+                            	.external _Shift_Buff
+0000985B                    	.code
+                            	.public _F_Data_Cover
+                            	_F_Data_Cover:
+0000985B 88 DA              		push r5 to [sp]
+0000985C 08 0B 01 00        		r5 = sp+1
+0000985E 98 D8              		push r2,r4 to [sp]
+0000985F 03 92              		r1 = [r5+3]						//Get the Buffer Address
+00009860 04 94              		r2 = [r5+4]						//Get Shift Num
+00009861 05 96              		r3 = [r5+5]						//Get All the Data`s number want shift
+00009862 06 98              		r4 = [r5+6]						//Get bit Numbers
+00009863 40 F0 B1 98        		call F_Data_Move
+00009865 1B D7 02 00        		[Num_buf] = r3
+00009867 09 93 0F 00        		r1 = _Shift_Data_buf
+00009869 43 02              		r1 = r1+3
+0000986A 19 D3 01 00        		[Data_Add] = r1// to [sp]
+0000986C 1C D9 04 00        		[Bit_Num] = r4
+0000986E 0A C5 FF FF        		test r2,0xffff
+00009870 01 4E              		jnz F_Data_Cover_L1
+00009871 0E EE              		jmp F_Data_Cover_NotS
+                            	F_Data_Cover_L1:					//Shift the Number of the source begin....
+00009872 11 93 01 00        		r1 = [Data_Add]
+00009874 13 97 02 00        		r3 = [Num_buf]
+00009876 40 98              		r4 = 0
+00009877 5C 99              		r4 = r4 lsl 4
+                            	F_Data_Cover_L2:
+00009878 C1 98              		r4 = [r1]
+00009879 84 99              		r4 = r4 rol 1
+0000987A C9 D8              		[r1--] = r4
+0000987B 54 99              		r4 = r4 lsl 3
+0000987C 41 26              		r3-=1
+0000987D 46 4E              		jnz	F_Data_Cover_L2
+0000987E 41 24              		r2-=1
+0000987F 4E 4E              		jnz	F_Data_Cover_L1				//...end
+                            	F_Data_Cover_NotS:
+00009880 13 97 02 00        		r3 = [Num_buf]					//Get the data number for all(word)
+00009882 0C 99 0B 00        		r4 = _Shift_Buff			//index to Data of LCD Read Back
+00009884 43 08              		r4 += 3
+00009885 0A 95 0F 00        		r2 = _Shift_Data_buf		//index to Data of Source
+00009887 43 04              		r2 += 3
+00009888 11 93 05 00        		r1 = [_CurPaintMode]
+0000988A 02 5E              		jz ?F_Data_Cover_Cover
+0000988B 44 42              		cmp r1,PAINT_RECO//VER
+0000988C 0A 4E              		jnz	?F_Data_Cover_Not
+                            	?F_Data_Cover_Cover:
+0000988D 0D 9B 13 00        		r5 = _Cover_Data_buf
+0000988F 43 0A              		r5 += 3
+                            	?F_Data_Cover_L21:
+00009890 CC 92              		r1 = [r4--]
+00009891 CD B2              		r1 = r1 & [r5--]
+00009892 C2 A2              		r1 = r1 | [r2]
+00009893 CA D2              		[r2--] = r1
+00009894 41 26              		r3 -= 1
+00009895 46 4E              		jnz ?F_Data_Cover_L21
+00009896 17 EE              		jmp F_Data_Cover_Exit
+                            	?F_Data_Cover_Not:
+00009897 41 42              		cmp r1,PAINT_SET
+00009898 06 4E              		jnz ?F_Data_Cover_Not1
+                            	?F_Data_SET_L1:
+00009899 CC 92              		r1 = [r4--]
+0000989A C2 A2              		r1 = r1|[r2]
+0000989B CA D2              		[r2--] = r1
+0000989C 41 26              		r3-=1
+0000989D 45 4E              		jnz ?F_Data_SET_L1
+0000989E 0F EE              		jmp F_Data_Cover_Exit
+                            	?F_Data_Cover_Not1:
+0000989F 42 42              		cmp r1,PAINT_CLR
+000098A0 08 4E              		jnz ?F_Data_Cover_Not2
+                            	?F_Data_CLR_L1:
+000098A1 C2 92              		r1 = [r2]
+000098A2 09 83 FF FF        		r1 = r1^0xffff
+000098A4 CC B2              		r1 = r1&[r4--]
+000098A5 CA D2              		[r2--] = r1
+000098A6 41 26              		r3-=1
+000098A7 47 4E              		jnz ?F_Data_CLR_L1
+000098A8 05 EE              		jmp	F_Data_Cover_Exit
+                            	?F_Data_Cover_Not2:
+                            	?F_Data_REV_L1:
+000098A9 CC 92              		r1 = [r4--]
+000098AA C2 82              		r1 = r1^[r2]
+000098AB CA D2              		[r2--] = r1
+000098AC 41 26              		r3-=1
+000098AD 45 4E              		jnz ?F_Data_REV_L1
+                            	F_Data_Cover_Exit:
+000098AE 98 92              		pop r2,r4 from [sp]
+000098AF 88 98              		pop r5 from [sp]
+000098B0 90 9A              		retf
+                            		
+                            	F_Data_Move:
+000098B1 A0 DA              		push r2,r5 to [sp]
+000098B2 0C B7 0F 00        		r3 = r4&0x0f
+000098B4 7C 99              		r4 = r4 lsr 4
+000098B5 04 03              		r1 = r1+r4
+000098B6 0B C7 FF 00        		test r3,0xff
+000098B8 02 4E              		jnz F_Data_Move_NotAd
+000098B9 41 22              		r1-=1
+000098BA 01 EE              		jmp	F_Data_Move_22
+                            	F_Data_Move_NotAd:
+000098BB 41 08              		r4 = r4+1
+                            	F_Data_Move_22:
+000098BC 0A 95 0F 00        		r2 = _Shift_Data_buf
+000098BE 43 04              		r2 = r2+3
+000098BF 15 9B 05 00        		r5 = [_CurPaintMode]
+000098C1 44 4A              		cmp r5,PAINT_RECO
+000098C2 07 4E              		jnz F_Data_Move_Loop
+                            	F_Data_Move_Loop1:
+000098C3 C9 96              		r3 = [r1--]
+000098C4 0B 87 FF FF        		r3 = r3^0xffff
+000098C6 CA D6              		[r2--] = r3				//bug1
+000098C7 41 28              		r4-=1
+000098C8 46 4E              		jnz	F_Data_Move_Loop1
+000098C9 04 EE              		jmp F_Data_Move_Exit
+                            	F_Data_Move_Loop:
+000098CA C9 96              		r3 = [r1--]
+000098CB CA D6              		[r2--] = r3				//bug1
+000098CC 41 28              		r4-=1
+000098CD 44 4E              		jnz	F_Data_Move_Loop
+                            	F_Data_Move_Exit:
+000098CE A0 92              		pop r2,r5 from [sp]
+000098CF 90 9A              		retf
+                            	
+                            	//************************************************************************
+                            	// 
+                            	// 设计者: xinqiang
+                            	// 描  述:
+                            	// 日  期: 2005.6.20
+                            	// 版本号: 1.0
+                            	//*************************************************************************
+                            	.public _F_Cover_Initial
+                            	_F_Cover_Initial:
+000098D0 88 DA              		push r5 to [sp]
+000098D1 08 0B 01 00        		r5 = sp+1
+000098D3 A0 D8              		push r1,r4 to [sp]
+000098D4 04 94              		r2 = [r5+4]				//Get the shift number
+                            	//	r4 = [r5+5]
+000098D5 03 92              		r1 = [r5+3]				//Get the bit number
+000098D6 01 4E              		jnz	?F_Cover_NZ
+000098D7 26 EE              		jmp	?F_Cover_Exit	
+                            	?F_Cover_NZ:
+000098D8 0D 9B 13 00        		r5 = _Cover_Data_buf
+000098DA 43 0A              		r5+=3
+000098DB 44 96              		r3 = 4
+000098DC 0C 99 FF FF        		r4 = 0xffff
+000098DE C5 D8              		[r5] = r4
+000098DF 40 98              		r4 = 0
+000098E0 5C 99              		r4 = r4 lsl 4
+                            	?F_Cover_Loop1:
+000098E1 C5 98              		r4 = [r5]
+000098E2 84 99              		r4 = r4 rol 1
+000098E3 CD D8              		[r5--] = r4
+000098E4 94 99              		r4 = r4 rol 3
+000098E5 41 26              		r3-=1
+000098E6 46 4E              		jnz ?F_Cover_Loop1
+000098E7 44 0A              		r5+=4
+000098E8 40 98              		r4 = 0
+000098E9 5C 99              		r4 = r4 lsl 4
+000098EA 44 96              		r3 = 4
+000098EB 41 22              		r1-=1
+000098EC 4C 4E              		jnz ?F_Cover_Loop1
+000098ED 0A C5 FF FF        		test r2,0xffff
+000098EF 01 4E              		jnz	?F_Cover_Loop2
+000098F0 0D EE              		jmp	?F_Cover_Exit
+                            	?F_Cover_Loop2:
+000098F1 0C 99 FF FF        		r4 = 0xffff;
+000098F3 5C 99              		r4 = r4 lsl 4
+000098F4 44 96              		r3 = 4
+                            	?F_Cover_Loop3:
+000098F5 C5 98              		r4 = [r5]
+000098F6 84 99              		r4 = r4 rol 1
+000098F7 CD D8              		[r5--] = r4
+000098F8 54 99              		r4 = r4 lsl 3
+000098F9 41 26              		r3-=1
+000098FA 46 4E              		jnz ?F_Cover_Loop3
+000098FB 44 0A              		r5+=4
+000098FC 41 24              		r2-=1
+000098FD 4D 4E              		jnz ?F_Cover_Loop2
+                            	?F_Cover_Exit:
+000098FE A0 90              		pop r1,r4 from [sp]
+000098FF 88 98              		pop r5 from [sp]
+00009900 90 9A              		retf
+                            	
+                            	//****************************************************************************************************
+                            	// 128X64I液晶底层驱动画圆误差计算  W_Red_Err(int *a,int *b,int *r)
+                            	// 设计者: powerint
+                            	// 描  述: 系统初始化
+                            	// 日  期: 2004.5.9
+                            	// 版本号: 1.2
+                            	//****************************************************************************************************
+                            	.PUBLIC _W_Red_Err
+00009901 88 DA              	_W_Red_Err: push bp,bp to [sp]
+00009902 08 0B 01 00        	            bp = sp+1
+00009904 03 96              	            r3 = [bp+3]
+00009905 C3 96              	            r3 = [r3]
+00009906 41 06              	            r3 = r3+1
+00009907 03 99              	            r4 = r3
+00009908 0C F6              	            mr = r3*r4,us
+00009909 03 93              	            r1 = r3
+0000990A 04 96              	            r3 = [bp+4]
+0000990B C3 96              	            r3 = [r3]
+0000990C 03 99              	            r4 = r3
+0000990D 0C F6              	            mr = r3*r4,us
+0000990E 03 03              	            r1+= r3
+0000990F 05 96              	            r3 = [bp+5]
+00009910 C3 96              	            r3 = [r3]
+00009911 03 99              	            r4 = r3
+00009912 0C F6              	            mr = r3*r4,us
+00009913 03 23              	            r1-=r3
+00009914 06 3E              	            jl squ1
+00009915 04 98              	            r4 = [bp+4]
+00009916 C4 96              	            r3 = [r4]
+00009917 03 23              	            r1-= r3
+00009918 02 3E              	            jl squ1
+00009919 41 26              	            r3-=1
+0000991A C4 D6              	            [r4] = r3;
+0000991B 03 98              	      squ1: r4 = [bp+3]
+0000991C C4 96              	            r3 = [r4]
+0000991D 41 06              	            r3+=1
+0000991E C4 D6              	            [r4] = r3
+0000991F 88 98              	            pop bp,bp from [sp]
+00009920 90 9A              	            retf       
+0 error(s), 0 warning(s).
+
+
+
+
+

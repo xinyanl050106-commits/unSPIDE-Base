@@ -1,0 +1,40 @@
+Version: 3.0
+Options: m37
+Obj: "C:\Program Files (x86)\Generalplus\unSPIDE 3.0.13\startupcode\startupD.obj"
+Obj: "D:\unSPIDE\EXAMPLE-F\ex2_LCD_Chinese\Debug\Resource.obj"
+Obj: "D:\unSPIDE\EXAMPLE-F\ex2_LCD_Chinese\Debug\main.obj"
+Obj: "D:\unSPIDE\EXAMPLE-F\ex2_LCD_Chinese\Debug\SPLC501User.obj"
+Obj: "D:\unSPIDE\EXAMPLE-F\ex2_LCD_Chinese\Debug\Chinese_Table.obj"
+Obj: "D:\unSPIDE\EXAMPLE-F\ex2_LCD_Chinese\Debug\SPLC501Driver_IO.obj"
+Obj: "D:\unSPIDE\EXAMPLE-F\ex2_LCD_Chinese\Debug\DataOSforLCD.obj"
+Lib: "C:\Program Files (x86)\Generalplus\unSPIDE 3.0.13\library\CMacro\CMacro1016.lib"
+Output: "D:\unSPIDE\EXAMPLE-F\ex2_LCD_Chinese\Debug\ex2_LCD_Chinese.S37"
+;Locate: unSP_StartUp in "startupD.obj" at 8009 
+;Align: unSP_StartUp in "startupD.obj" with 0 
+;Locate: IRAM in "main.obj" at 9BA5  linkat 5 
+;Align: IRAM in "main.obj" with 0 
+;Locate: IRAM in "SPLC501User.obj" at 9BB9  linkat 19 
+;Align: IRAM in "SPLC501User.obj" with 0 
+;Locate: RAM in "DataOSforLCD.obj" at 1 
+;Align: RAM in "DataOSforLCD.obj" with 0 
+;Locate: CODE in "main.obj" at 97CB 
+;Align: CODE in "main.obj" with 0 
+;Locate: CODE in "SPLC501User.obj" at 812A 
+;Align: CODE in "SPLC501User.obj" with 0 
+;Locate: CODE in "SPLC501Driver_IO.obj" at 92DE 
+;Align: CODE in "SPLC501Driver_IO.obj" with 0 
+;Locate: CODE in "DataOSforLCD.obj" at 9964 
+;Align: CODE in "DataOSforLCD.obj" with 0 
+;Locate: CODE in "./divi1" of "CMacro1016.lib"  at 9A9F 
+;Align: CODE in "./divi1" of "CMacro1016.lib"  with 0 
+;Locate: CODE in "./modi1" of "CMacro1016.lib"  at 9A2A 
+;Align: CODE in "./modi1" of "CMacro1016.lib"  with 0 
+;Locate: CODE in "./lshiu1" of "CMacro1016.lib"  at 9B79 
+;Align: CODE in "./lshiu1" of "CMacro1016.lib"  with 0 
+;Locate: CODE in "./rshu1" of "CMacro1016.lib"  at 9B57 
+;Align: CODE in "./rshu1" of "CMacro1016.lib"  with 0 
+;Locate: CODE in "./clz" of "CMacro1016.lib"  at 9B0E 
+;Align: CODE in "./clz" of "CMacro1016.lib"  with 0 
+;Locate: CODE in "./__divi16_n" of "CMacro1016.lib"  at 9B9B 
+;Align: CODE in "./__divi16_n" of "CMacro1016.lib"  with 0 
+;Locate: __sn_init_table at 8000 

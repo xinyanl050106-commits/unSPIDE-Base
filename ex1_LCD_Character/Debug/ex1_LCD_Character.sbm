@@ -1,0 +1,745 @@
+.stabs "startup_code.",0x3c,0,0,0
+.stabs "__sn_main:F15",36,0,0,     38677
+.stabs "__sn_end:F15",36,0,0,     32804
+.stabs "__sn_exception:F15",36,0,0,     32805
+.stabs "D:/unSPIDE/Example/SPCE061A/example/model_Exa/ex1_LCD_Character/",0x64,0,3,     38677
+.stabs "D:/unSPIDE/Example/SPCE061A/example/model_Exa/ex1_LCD_Character/main.c",0x64,0,3,     38677
+.stabs "int:t1=r1;-32768;32767;",128,0,0,0
+.stabs "char:t2=r2;0;127;",128,0,0,0
+.stabs "long int:t3=r3;-2147483648;2147483647;",128,0,0,0
+.stabs "unsigned int:t4=r4;0;65535;",128,0,0,0
+.stabs "long unsigned int:t5=r5;0;4294967295;",128,0,0,0
+.stabs "long long int:t6=r6;-2147483648;2147483647;",128,0,0,0
+.stabs "long long unsigned int:t7=r7;0;4294967295;",128,0,0,0
+.stabs "short int:t8=r8;-32768;32767;",128,0,0,0
+.stabs "short unsigned int:t9=r9;0;65535;",128,0,0,0
+.stabs "signed char:t10=r10;-32768;32767;",128,0,0,0
+.stabs "unsigned char:t11=r11;0;65535;",128,0,0,0
+.stabs "float:t12=r1;2;0;",128,0,0,0
+.stabs "double:t13=r1;2;0;",128,0,0,0
+.stabs "long double:t14=r1;2;0;",128,0,0,0
+.stabs "complex int:t15=s2real:1,0,16;imag:1,16,16;;",128,0,0,0
+.stabs "complex float:t16=r16;2;0;",128,0,0,0
+.stabs "complex double:t17=r17;2;0;",128,0,0,0
+.stabs "complex long double:t18=r18;2;0;",128,0,0,0
+.stabs "void:t19=19",128,0,0,0
+.stabs "main:F1",36,0,0,     38677
+.stabn 0x44,0,17,         0
+.stabn 0xa6,0,0,5
+.stabn 0x44,0,19,         7
+.stabn 0x44,0,20,        13
+.stabn 0x44,0,21,        19
+.stabn 0x44,0,24,        25
+.stabn 0x44,0,25,        28
+.stabn 0x44,0,26,        31
+.stabn 0x44,0,29,        34
+.stabn 0x44,0,30,        40
+.stabn 0x44,0,31,        45
+.stabn 0x44,0,33,        50
+.stabn 0x44,0,34,        55
+.stabn 0x44,0,36,        69
+.stabn 0x44,0,38,        73
+.stabn 0x44,0,40,        76
+.stabn 0x44,0,42,        81
+.stabn 0x44,0,43,        93
+.stabn 0x44,0,44,       116
+.stabn 0x44,0,45,       121
+.stabn 0x44,0,46,       135
+.stabn 0x44,0,47,       137
+.stabn 0x44,0,49,       142
+.stabn 0x44,0,50,       154
+.stabn 0x44,0,51,       177
+.stabn 0x44,0,52,       182
+.stabn 0x44,0,55,       196
+.stabn 0x44,0,56,       199
+.stabn 0x44,0,57,       201
+.stabn 0x44,0,57,       201
+.stabn 0xc0,0,0,         7
+.stabs "uiKey:4",128,0,0,0
+.stabs "yOffset:1",128,0,0,1
+.stabs "yMin:1",128,0,0,2
+.stabs "yMax:1",128,0,0,3
+.stabn 0xe0,0,0,       201
+.stabf        204
+.stabs "KeyScan:F4",36,0,0,     38881
+.stabn 0x44,0,60,         0
+.stabn 0xa6,0,0,6
+.stabn 0x44,0,64,         6
+.stabn 0x44,0,65,        11
+.stabn 0x44,0,68,        19
+.stabn 0x44,0,71,        37
+.stabn 0x44,0,72,        73
+.stabn 0x44,0,73,        76
+.stabn 0x44,0,68,        76
+.stabn 0x44,0,75,        94
+.stabn 0x44,0,76,       104
+.stabn 0x44,0,77,       119
+.stabn 0x44,0,77,       119
+.stabn 0xc0,0,0,         6
+.stabs "uiData1:4",128,0,0,0
+.stabs "uiData2:4",128,0,0,1
+.stabs "i:4",128,0,0,2
+.stabn 0xc0,0,0,        37
+.stabs "j:4",128,0,0,3
+.stabn 0xe0,0,0,        76
+.stabn 0xe0,0,0,       119
+.stabf        122
+.stabs "D:/unSPIDE/Example/SPCE061A/example/model_Exa/ex1_LCD_Character/",0x64,0,3,     32884
+.stabs "D:/unSPIDE/Example/SPCE061A/example/model_Exa/ex1_LCD_Character/SPLC501User.c",0x64,0,3,     32884
+.stabs "int:t1=r1;-32768;32767;",128,0,0,0
+.stabs "char:t2=r2;0;127;",128,0,0,0
+.stabs "long int:t3=r3;-2147483648;2147483647;",128,0,0,0
+.stabs "unsigned int:t4=r4;0;65535;",128,0,0,0
+.stabs "long unsigned int:t5=r5;0;4294967295;",128,0,0,0
+.stabs "long long int:t6=r6;-2147483648;2147483647;",128,0,0,0
+.stabs "long long unsigned int:t7=r7;0;4294967295;",128,0,0,0
+.stabs "short int:t8=r8;-32768;32767;",128,0,0,0
+.stabs "short unsigned int:t9=r9;0;65535;",128,0,0,0
+.stabs "signed char:t10=r10;-32768;32767;",128,0,0,0
+.stabs "unsigned char:t11=r11;0;65535;",128,0,0,0
+.stabs "float:t12=r1;2;0;",128,0,0,0
+.stabs "double:t13=r1;2;0;",128,0,0,0
+.stabs "long double:t14=r1;2;0;",128,0,0,0
+.stabs "complex int:t15=s2real:1,0,16;imag:1,16,16;;",128,0,0,0
+.stabs "complex float:t16=r16;2;0;",128,0,0,0
+.stabs "complex double:t17=r17;2;0;",128,0,0,0
+.stabs "complex long double:t18=r18;2;0;",128,0,0,0
+.stabs "void:t19=19",128,0,0,0
+.stabs "CurPaintMode:G4",32,0,0,         5
+.stabs "CurPowerMode:G4",32,0,0,         6
+.stabs "CurLCDSet:G4",32,0,0,         7
+.stabs "CurScroll:G4",32,0,0,         8
+.stabs "CurScrMode:G4",32,0,0,         9
+.stabs "CurASCIIFont:G4",32,0,0,        10
+.stabs "F_LCD_ONOFF:F19",36,0,0,     32884
+.stabn 0x44,0,33,         0
+.stabn 0xa6,0,0,1
+.stabn 0x44,0,34,         7
+.stabn 0x44,0,35,        13
+.stabn 0x44,0,37,        21
+.stabn 0x44,0,38,        27
+.stabn 0x44,0,38,        27
+.stabs "SetCom:p4",160,0,0,4
+.stabf         30
+.stabs "LCD501_Init:F19",36,0,0,     32914
+.stabn 0x44,0,47,         0
+.stabn 0xa6,0,0,3
+.stabn 0x44,0,49,         7
+.stabn 0x44,0,50,         9
+.stabn 0x44,0,51,        15
+.stabn 0x44,0,53,        20
+.stabn 0x44,0,54,        26
+.stabn 0x44,0,56,        31
+.stabn 0x44,0,57,        36
+.stabn 0x44,0,59,        42
+.stabn 0x44,0,60,        48
+.stabn 0x44,0,61,        54
+.stabn 0x44,0,62,        60
+.stabn 0x44,0,64,        66
+.stabn 0x44,0,65,        72
+.stabn 0x44,0,68,        77
+.stabn 0x44,0,70,        83
+.stabn 0x44,0,72,        92
+.stabn 0x44,0,73,        99
+.stabn 0x44,0,74,       104
+.stabn 0x44,0,75,       109
+.stabn 0x44,0,77,       127
+.stabn 0x44,0,75,       133
+.stabn 0x44,0,70,       150
+.stabn 0x44,0,80,       156
+.stabn 0x44,0,81,       159
+.stabn 0x44,0,82,       162
+.stabn 0x44,0,83,       165
+.stabn 0x44,0,84,       168
+.stabn 0x44,0,85,       171
+.stabn 0x44,0,86,       174
+.stabn 0x44,0,86,       174
+.stabs "InitialData:p4",160,0,0,6
+.stabn 0xc0,0,0,         7
+.stabs "i:4",128,0,0,0
+.stabs "j:4",128,0,0,1
+.stabn 0xe0,0,0,       174
+.stabf        177
+.stabs "LCD501_Power:F19",36,0,0,     33091
+.stabn 0x44,0,100,         0
+.stabn 0xa6,0,0,1
+.stabn 0x44,0,101,         7
+.stabn 0x44,0,103,        13
+.stabn 0x44,0,104,        19
+.stabn 0x44,0,105,        25
+.stabn 0x44,0,106,        30
+.stabn 0x44,0,107,        33
+.stabn 0x44,0,108,        35
+.stabn 0x44,0,110,        41
+.stabn 0x44,0,111,        47
+.stabn 0x44,0,112,        53
+.stabn 0x44,0,113,        56
+.stabn 0x44,0,115,        58
+.stabn 0x44,0,118,        80
+.stabn 0x44,0,119,        86
+.stabn 0x44,0,121,        88
+.stabn 0x44,0,122,        94
+.stabn 0x44,0,123,        99
+.stabn 0x44,0,124,       105
+.stabn 0x44,0,125,       111
+.stabn 0x44,0,127,       113
+.stabn 0x44,0,128,       119
+.stabn 0x44,0,129,       124
+.stabn 0x44,0,130,       130
+.stabn 0x44,0,131,       136
+.stabn 0x44,0,133,       138
+.stabn 0x44,0,134,       144
+.stabn 0x44,0,136,       146
+.stabn 0x44,0,138,       150
+.stabn 0x44,0,138,       150
+.stabs "ModeCode:p4",160,0,0,4
+.stabf        153
+.stabs "LCD501_SetContrast:F19",36,0,0,     33244
+.stabn 0x44,0,148,         0
+.stabn 0xa6,0,0,1
+.stabn 0x44,0,149,         7
+.stabn 0x44,0,150,        13
+.stabn 0x44,0,151,        16
+.stabn 0x44,0,152,        22
+.stabn 0x44,0,153,        28
+.stabn 0x44,0,154,        32
+.stabn 0x44,0,154,        32
+.stabs "Contrast:p4",160,0,0,4
+.stabf         35
+.stabs "LCD501_GetContrast:F4",36,0,0,     33279
+.stabn 0x44,0,164,         0
+.stabn 0xa6,0,0,0
+.stabn 0x44,0,165,         5
+.stabn 0x44,0,166,        10
+.stabn 0x44,0,166,        10
+.stabf         12
+.stabs "LCD501_ScrollUp:F19",36,0,0,     33291
+.stabn 0x44,0,176,         0
+.stabn 0xa6,0,0,1
+.stabn 0x44,0,177,         7
+.stabn 0x44,0,178,        13
+.stabn 0x44,0,179,        21
+.stabn 0x44,0,180,        29
+.stabn 0x44,0,181,        37
+.stabn 0x44,0,181,        37
+.stabs "Rows:p4",160,0,0,4
+.stabf         40
+.stabs "LCD501_GetScroll:F4",36,0,0,     33331
+.stabn 0x44,0,191,         0
+.stabn 0xa6,0,0,0
+.stabn 0x44,0,192,         5
+.stabn 0x44,0,193,        10
+.stabn 0x44,0,193,        10
+.stabf         12
+.stabs "LCD501_ReverseColor:F19",36,0,0,     33343
+.stabn 0x44,0,203,         0
+.stabn 0xa6,0,0,1
+.stabn 0x44,0,204,         7
+.stabn 0x44,0,206,        13
+.stabn 0x44,0,207,        19
+.stabn 0x44,0,208,        22
+.stabn 0x44,0,211,        24
+.stabn 0x44,0,212,        30
+.stabn 0x44,0,214,        33
+.stabn 0x44,0,214,        33
+.stabf         36
+.stabs "LCD501_ClrScreen:F19",36,0,0,     33379
+.stabn 0x44,0,223,         0
+.stabn 0xa6,0,0,3
+.stabn 0x44,0,225,         7
+.stabn 0x44,0,226,        13
+.stabn 0x44,0,228,        19
+.stabn 0x44,0,230,        22
+.stabn 0x44,0,232,        31
+.stabn 0x44,0,233,        38
+.stabn 0x44,0,234,        43
+.stabn 0x44,0,235,        48
+.stabn 0x44,0,236,        54
+.stabn 0x44,0,238,        72
+.stabn 0x44,0,236,        78
+.stabn 0x44,0,230,        95
+.stabn 0x44,0,241,       101
+.stabn 0x44,0,241,       101
+.stabs "Mode:p4",160,0,0,6
+.stabn 0xc0,0,0,         7
+.stabs "i:4",128,0,0,0
+.stabs "j:4",128,0,0,1
+.stabn 0xe0,0,0,       101
+.stabf        104
+.stabs "F_LCD_LineRun:F19",36,0,0,     33483
+.stabn 0x44,0,250,         0
+.stabn 0xa6,0,0,1
+.stabn 0x44,0,251,         7
+.stabn 0x44,0,252,        13
+.stabn 0x44,0,253,        16
+.stabn 0x44,0,254,        24
+.stabn 0x44,0,254,        24
+.stabs "line:p4",160,0,0,4
+.stabf         27
+.stabs "LCD501_SetPaintMode:F19",36,0,0,     33510
+.stabn 0x44,0,316,         0
+.stabn 0xa6,0,0,0
+.stabn 0x44,0,317,         5
+.stabn 0x44,0,318,        11
+.stabn 0x44,0,319,        14
+.stabn 0x44,0,320,        18
+.stabn 0x44,0,320,        18
+.stabs "ModeCode:p4",160,0,0,3
+.stabf         20
+.stabs "LCD501_GetPaintMode:F4",36,0,0,     33530
+.stabn 0x44,0,340,         0
+.stabn 0xa6,0,0,0
+.stabn 0x44,0,341,         5
+.stabn 0x44,0,342,        10
+.stabn 0x44,0,342,        10
+.stabf         12
+.stabs "LCD501_PutPixel:F19",36,0,0,     33542
+.stabn 0x44,0,352,         0
+.stabn 0xa6,0,0,10
+.stabn 0x44,0,354,         7
+.stabn 0x44,0,356,        13
+.stabn 0x44,0,357,        19
+.stabn 0x44,0,358,        23
+.stabn 0x44,0,359,        35
+.stabn 0x44,0,360,        48
+.stabn 0x44,0,362,        59
+.stabn 0x44,0,363,        70
+.stabn 0x44,0,364,        85
+.stabn 0x44,0,365,        87
+.stabn 0x44,0,366,        99
+.stabn 0x44,0,367,       110
+.stabn 0x44,0,368,       115
+.stabn 0x44,0,369,       124
+.stabn 0x44,0,370,       130
+.stabn 0x44,0,371,       137
+.stabn 0x44,0,373,       149
+.stabn 0x44,0,374,       171
+.stabn 0x44,0,377,       173
+.stabn 0x44,0,378,       197
+.stabn 0x44,0,379,       223
+.stabn 0x44,0,380,       225
+.stabn 0x44,0,381,       243
+.stabn 0x44,0,383,       245
+.stabn 0x44,0,384,       254
+.stabn 0x44,0,385,       260
+.stabn 0x44,0,385,       260
+.stabs "x:p4",160,0,0,13
+.stabs "y:p4",160,0,0,14
+.stabn 0xc0,0,0,         7
+.stabs "x_low:4",128,0,0,0
+.stabs "x_hight:4",128,0,0,1
+.stabs "Dot_Mask_Buf:4",128,0,0,2
+.stabs "y_Page:4",128,0,0,3
+.stabn 0xe0,0,0,       260
+.stabf        263
+.stabs "LCD501_Line:F19",36,0,0,     33805
+.stabn 0x44,0,397,         0
+.stabn 0xa6,0,0,8
+.stabn 0x44,0,398,         7
+.stabn 0x44,0,399,        13
+.stabn 0x44,0,400,        19
+.stabn 0x44,0,402,        34
+.stabn 0x44,0,403,        37
+.stabn 0x44,0,404,        45
+.stabn 0x44,0,405,        52
+.stabn 0x44,0,406,        59
+.stabn 0x44,0,407,        71
+.stabn 0x44,0,409,        78
+.stabn 0x44,0,410,        88
+.stabn 0x44,0,411,       107
+.stabn 0x44,0,412,       120
+.stabn 0x44,0,414,       125
+.stabn 0x44,0,415,       135
+.stabn 0x44,0,417,       141
+.stabn 0x44,0,419,       150
+.stabn 0x44,0,421,       163
+.stabn 0x44,0,423,       172
+.stabn 0x44,0,424,       186
+.stabn 0x44,0,425,       207
+.stabn 0x44,0,426,       209
+.stabn 0x44,0,427,       226
+.stabn 0x44,0,428,       236
+.stabn 0x44,0,429,       249
+.stabn 0x44,0,430,       251
+.stabn 0x44,0,433,       253
+.stabn 0x44,0,435,       270
+.stabn 0x44,0,437,       279
+.stabn 0x44,0,438,       289
+.stabn 0x44,0,439,       311
+.stabn 0x44,0,440,       313
+.stabn 0x44,0,441,       325
+.stabn 0x44,0,442,       339
+.stabn 0x44,0,443,       352
+.stabn 0x44,0,445,       354
+.stabn 0x44,0,445,       354
+.stabs "x:p4",160,0,0,11
+.stabs "y:p4",160,0,0,12
+.stabs "e_x:p4",160,0,0,13
+.stabs "e_y:p4",160,0,0,14
+.stabn 0xc0,0,0,         7
+.stabs "Offset_x:1",128,0,0,0
+.stabs "Offset_y:1",128,0,0,1
+.stabs "Offset_k:1",128,0,0,2
+.stabs "Err_d:1",128,0,0,3
+.stabn 0xe0,0,0,       354
+.stabf        357
+.stabs "LCD_PaintRed_Dot:F19",36,0,0,     34162
+.stabn 0x44,0,457,         0
+.stabn 0xa6,0,0,1
+.stabn 0x44,0,458,         7
+.stabn 0x44,0,460,        17
+.stabn 0x44,0,461,        68
+.stabn 0x44,0,462,       119
+.stabn 0x44,0,465,       121
+.stabn 0x44,0,466,       148
+.stabn 0x44,0,467,       175
+.stabn 0x44,0,468,       202
+.stabn 0x44,0,470,       229
+.stabn 0x44,0,470,       229
+.stabs "x:p1",160,0,0,4
+.stabs "y:p1",160,0,0,5
+.stabs "a:p1",160,0,0,6
+.stabs "b:p1",160,0,0,7
+.stabs "mode:p1",160,0,0,8
+.stabf        232
+.stabs "LCD501_Circle:F19",36,0,0,     34394
+.stabn 0x44,0,472,         0
+.stabn 0xa6,0,0,6
+.stabn 0x44,0,473,         7
+.stabn 0x44,0,475,        15
+.stabn 0x44,0,476,        26
+.stabn 0x44,0,477,        37
+.stabn 0x44,0,478,        44
+.stabn 0x44,0,479,        49
+.stabn 0x44,0,481,        53
+.stabn 0x44,0,482,        56
+.stabn 0x44,0,483,        84
+.stabn 0x44,0,484,        95
+.stabn 0x44,0,486,       104
+.stabn 0x44,0,487,       132
+.stabn 0x44,0,489,       134
+.stabn 0x44,0,490,       166
+.stabn 0x44,0,491,       179
+.stabn 0x44,0,493,       188
+.stabn 0x44,0,494,       220
+.stabn 0x44,0,496,       222
+.stabn 0x44,0,497,       224
+.stabn 0x44,0,498,       233
+.stabn 0x44,0,498,       233
+.stabs "x:p4",160,0,0,9
+.stabs "y:p4",160,0,0,10
+.stabs "r:p4",160,0,0,11
+.stabs "Mode:p4",160,0,0,12
+.stabn 0xc0,0,0,         7
+.stabs "arx1:1",128,0,0,0
+.stabs "ary1:1",128,0,0,1
+.stabs "arx2:1",128,0,0,2
+.stabs "ary2:1",128,0,0,3
+.stabs "uiTemp:4",128,0,0,4
+.stabn 0xe0,0,0,       233
+.stabf        236
+.stabs "LCD501_Rectangle:F19",36,0,0,     34630
+.stabn 0x44,0,514,         0
+.stabn 0xa6,0,0,2
+.stabn 0x44,0,516,         7
+.stabn 0x44,0,518,        18
+.stabn 0x44,0,519,        21
+.stabn 0x44,0,520,        29
+.stabn 0x44,0,522,        37
+.stabn 0x44,0,524,        52
+.stabn 0x44,0,525,        59
+.stabn 0x44,0,526,        71
+.stabn 0x44,0,528,        78
+.stabn 0x44,0,530,        88
+.stabn 0x44,0,531,       111
+.stabn 0x44,0,532,       138
+.stabn 0x44,0,533,       167
+.stabn 0x44,0,534,       200
+.stabn 0x44,0,537,       202
+.stabn 0x44,0,539,       221
+.stabn 0x44,0,540,       238
+.stabn 0x44,0,537,       241
+.stabn 0x44,0,543,       247
+.stabn 0x44,0,543,       247
+.stabs "left:p4",160,0,0,5
+.stabs "top:p4",160,0,0,6
+.stabs "right:p4",160,0,0,7
+.stabs "bottom:p4",160,0,0,8
+.stabs "Mode:p4",160,0,0,9
+.stabn 0xc0,0,0,         7
+.stabs "uiTemp:4",128,0,0,0
+.stabn 0xe0,0,0,       247
+.stabf        250
+.stabs "Shift_Buff:G20=ar1;0;3;4",32,0,0,        11
+.stabs "Shift_Data_buf:G20",32,0,0,        15
+.stabs "Cover_Data_buf:G20",32,0,0,        19
+.stabs "LCD501_Bitmap:F19",36,0,0,     34880
+.stabn 0x44,0,558,         0
+.stabn 0xa6,0,0,16
+.stabn 0x44,0,563,         7
+.stabn 0x44,0,564,        20
+.stabn 0x44,0,565,        32
+.stabn 0x44,0,566,        40
+.stabn 0x44,0,567,        48
+.stabn 0x44,0,568,        91
+.stabn 0x44,0,569,        93
+.stabn 0x44,0,570,       108
+.stabn 0x44,0,571,       114
+.stabn 0x44,0,572,       125
+.stabn 0x44,0,574,       148
+.stabn 0x44,0,576,       163
+.stabn 0x44,0,577,       180
+.stabn 0x44,0,578,       190
+.stabn 0x44,0,579,       202
+.stabn 0x44,0,580,       213
+.stabn 0x44,0,581,       237
+.stabn 0x44,0,582,       249
+.stabn 0x44,0,583,       260
+.stabn 0x44,0,585,       293
+.stabn 0x44,0,587,       314
+.stabn 0x44,0,588,       323
+.stabn 0x44,0,589,       335
+.stabn 0x44,0,590,       341
+.stabn 0x44,0,591,       386
+.stabn 0x44,0,593,       407
+.stabn 0x44,0,594,       423
+.stabn 0x44,0,595,       432
+.stabn 0x44,0,596,       441
+.stabn 0x44,0,597,       448
+.stabn 0x44,0,598,       455
+.stabn 0x44,0,599,       466
+.stabn 0x44,0,601,       498
+.stabn 0x44,0,591,       512
+.stabn 0x44,0,603,       529
+.stabn 0x44,0,604,       558
+.stabn 0x44,0,606,       579
+.stabn 0x44,0,607,       595
+.stabn 0x44,0,608,       604
+.stabn 0x44,0,609,       613
+.stabn 0x44,0,610,       620
+.stabn 0x44,0,611,       631
+.stabn 0x44,0,613,       649
+.stabn 0x44,0,614,       663
+.stabn 0x44,0,604,       672
+.stabn 0x44,0,616,       689
+.stabn 0x44,0,585,       708
+.stabn 0x44,0,618,       725
+.stabn 0x44,0,618,       725
+.stabs "x:p4",160,0,0,19
+.stabs "y:p4",160,0,0,20
+.stabs "word:p21=*4",160,0,0,21
+.stabn 0xc0,0,0,         7
+.stabs "untype:4",128,0,0,0
+.stabs "Shift_Num:4",128,0,0,1
+.stabs "Read_Back:4",128,0,0,2
+.stabs "i:1",128,0,0,3
+.stabs "j:1",128,0,0,4
+.stabs "m:1",128,0,0,5
+.stabs "n:1",128,0,0,6
+.stabs "x_low:4",128,0,0,7
+.stabs "x_hight:4",128,0,0,8
+.stabs "y_whide:4",128,0,0,9
+.stabs "y_Number:4",128,0,0,10
+.stabs "y_Number_8:4",128,0,0,11
+.stabn 0xe0,0,0,       725
+.stabf        728
+.stabs "LCD501_FontSet:F19",36,0,0,     35608
+.stabn 0x44,0,627,         0
+.stabn 0xa6,0,0,0
+.stabn 0x44,0,628,         5
+.stabn 0x44,0,629,        16
+.stabn 0x44,0,630,        19
+.stabn 0x44,0,630,        19
+.stabs "Font:p4",160,0,0,3
+.stabf         21
+.stabs "LCD501_FontGet:F4",36,0,0,     35629
+.stabn 0x44,0,639,         0
+.stabn 0xa6,0,0,0
+.stabn 0x44,0,640,         5
+.stabn 0x44,0,641,        10
+.stabn 0x44,0,641,        10
+.stabf         12
+.stabs "F_LCD_WASII:F19",36,0,0,     35641
+.stabn 0x44,0,651,         0
+.stabn 0xa6,0,0,8
+.stabn 0x44,0,654,         7
+.stabn 0x44,0,655,        21
+.stabn 0x44,0,657,        27
+.stabn 0x44,0,659,        33
+.stabn 0x44,0,660,        39
+.stabn 0x44,0,661,        45
+.stabn 0x44,0,662,        52
+.stabn 0x44,0,663,        65
+.stabn 0x44,0,666,        67
+.stabn 0x44,0,667,        74
+.stabn 0x44,0,668,        86
+.stabn 0x44,0,669,       105
+.stabn 0x44,0,670,       111
+.stabn 0x44,0,672,       117
+.stabn 0x44,0,673,       135
+.stabn 0x44,0,675,       156
+.stabn 0x44,0,677,       172
+.stabn 0x44,0,678,       185
+.stabn 0x44,0,679,       200
+.stabn 0x44,0,680,       211
+.stabn 0x44,0,681,       219
+.stabn 0x44,0,683,       232
+.stabn 0x44,0,685,       242
+.stabn 0x44,0,686,       257
+.stabn 0x44,0,681,       270
+.stabn 0x44,0,673,       291
+.stabn 0x44,0,691,       308
+.stabn 0x44,0,691,       308
+.stabs "x:p1",160,0,0,11
+.stabs "page:p1",160,0,0,12
+.stabs "a:p4",160,0,0,13
+.stabn 0xc0,0,0,         7
+.stabs "i:1",128,0,0,0
+.stabs "j:1",128,0,0,1
+.stabs "X_Witch:1",128,0,0,2
+.stabs "Y_Witch:1",128,0,0,3
+.stabs "y_com:1",128,0,0,4
+.stabs "p_data:22=*1",128,0,0,5
+.stabn 0xe0,0,0,       308
+.stabf        311
+.stabs "LCD501_PutChar:F19",36,0,0,     35952
+.stabn 0x44,0,701,         0
+.stabn 0xa6,0,0,29
+.stabn 0x44,0,702,         7
+.stabn 0x44,0,704,        19
+.stabn 0x44,0,708,        47
+.stabn 0x44,0,709,        61
+.stabn 0x44,0,710,        67
+.stabn 0x44,0,711,        80
+.stabn 0x44,0,712,        93
+.stabn 0x44,0,713,       117
+.stabn 0x44,0,715,       123
+.stabn 0x44,0,716,       144
+.stabn 0x44,0,717,       169
+.stabn 0x44,0,718,       192
+.stabn 0x44,0,720,       213
+.stabn 0x44,0,722,       219
+.stabn 0x44,0,723,       225
+.stabn 0x44,0,724,       237
+.stabn 0x44,0,725,       244
+.stabn 0x44,0,726,       257
+.stabn 0x44,0,729,       259
+.stabn 0x44,0,730,       266
+.stabn 0x44,0,731,       278
+.stabn 0x44,0,732,       297
+.stabn 0x44,0,733,       303
+.stabn 0x44,0,735,       318
+.stabn 0x44,0,737,       336
+.stabn 0x44,0,739,       357
+.stabn 0x44,0,741,       373
+.stabn 0x44,0,742,       386
+.stabn 0x44,0,743,       401
+.stabn 0x44,0,744,       412
+.stabn 0x44,0,745,       420
+.stabn 0x44,0,746,       426
+.stabn 0x44,0,748,       439
+.stabn 0x44,0,750,       449
+.stabn 0x44,0,752,       458
+.stabn 0x44,0,753,       465
+.stabn 0x44,0,754,       479
+.stabn 0x44,0,755,       506
+.stabn 0x44,0,756,       524
+.stabn 0x44,0,757,       526
+.stabn 0x44,0,759,       551
+.stabn 0x44,0,760,       574
+.stabn 0x44,0,761,       581
+.stabn 0x44,0,762,       599
+.stabn 0x44,0,763,       628
+.stabn 0x44,0,766,       630
+.stabn 0x44,0,767,       653
+.stabn 0x44,0,768,       669
+.stabn 0x44,0,769,       692
+.stabn 0x44,0,770,       713
+.stabn 0x44,0,772,       731
+.stabn 0x44,0,774,       753
+.stabn 0x44,0,775,       781
+.stabn 0x44,0,776,       783
+.stabn 0x44,0,777,       808
+.stabn 0x44,0,778,       810
+.stabn 0x44,0,779,       835
+.stabn 0x44,0,780,       837
+.stabn 0x44,0,781,       855
+.stabn 0x44,0,783,       857
+.stabn 0x44,0,784,       866
+.stabn 0x44,0,786,       875
+.stabn 0x44,0,787,       882
+.stabn 0x44,0,788,       894
+.stabn 0x44,0,789,       921
+.stabn 0x44,0,790,       939
+.stabn 0x44,0,791,       941
+.stabn 0x44,0,793,       966
+.stabn 0x44,0,794,       987
+.stabn 0x44,0,795,       994
+.stabn 0x44,0,796,      1012
+.stabn 0x44,0,797,      1041
+.stabn 0x44,0,800,      1043
+.stabn 0x44,0,801,      1064
+.stabn 0x44,0,802,      1078
+.stabn 0x44,0,803,      1101
+.stabn 0x44,0,804,      1122
+.stabn 0x44,0,806,      1140
+.stabn 0x44,0,808,      1162
+.stabn 0x44,0,809,      1190
+.stabn 0x44,0,810,      1192
+.stabn 0x44,0,811,      1217
+.stabn 0x44,0,812,      1219
+.stabn 0x44,0,813,      1244
+.stabn 0x44,0,814,      1246
+.stabn 0x44,0,815,      1264
+.stabn 0x44,0,817,      1266
+.stabn 0x44,0,746,      1275
+.stabn 0x44,0,820,      1296
+.stabn 0x44,0,737,      1302
+.stabn 0x44,0,823,      1319
+.stabn 0x44,0,823,      1319
+.stabs "x:p1",160,0,0,32
+.stabs "y:p1",160,0,0,33
+.stabs "a:p4",160,0,0,34
+.stabn 0xc0,0,0,         7
+.stabs "i:1",128,0,0,0
+.stabs "j:1",128,0,0,1
+.stabs "X_Witch:1",128,0,0,2
+.stabs "Y_Witch:1",128,0,0,3
+.stabs "y_com:1",128,0,0,4
+.stabs "uiData1:4",128,0,0,5
+.stabs "uiData2:4",128,0,0,6
+.stabs "uiMask_low:4",128,0,0,7
+.stabs "uiMask:4",128,0,0,8
+.stabs "uiMask_mid:4",128,0,0,9
+.stabs "uiMask_mid2:4",128,0,0,10
+.stabs "Read_Back:4",128,0,0,11
+.stabs "Shift_Num:4",128,0,0,12
+.stabs "p_data:22",128,0,0,13
+.stabn 0xe0,0,0,      1319
+.stabf       1322
+.stabs "LCD501_PutString:F19",36,0,0,     37274
+.stabn 0x44,0,833,         0
+.stabn 0xa6,0,0,4
+.stabn 0x44,0,834,         7
+.stabn 0x44,0,835,        15
+.stabn 0x44,0,837,        21
+.stabn 0x44,0,838,        23
+.stabn 0x44,0,840,        29
+.stabn 0x44,0,842,        43
+.stabn 0x44,0,844,        52
+.stabn 0x44,0,845,        55
+.stabn 0x44,0,847,        74
+.stabn 0x44,0,848,        91
+.stabn 0x44,0,849,       113
+.stabn 0x44,0,850,       131
+.stabn 0x44,0,851,       137
+.stabn 0x44,0,852,       139
+.stabn 0x44,0,852,       139
+.stabs "x:p1",160,0,0,7
+.stabs "y:p1",160,0,0,8
+.stabs "string:p21",160,0,0,9
+.stabn 0xc0,0,0,         7
+.stabs "x_err:4",128,0,0,0
+.stabs "y_err:4",128,0,0,1
+.stabn 0xe0,0,0,       139
+.stabf        142
