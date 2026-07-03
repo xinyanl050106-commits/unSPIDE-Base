@@ -1,0 +1,30 @@
+Version: 3.0
+Options: m37
+Obj: "C:\Program Files (x86)\Generalplus\unSPIDE 3.0.13\startupcode\startupD.obj"
+Obj: "D:\unSPIDE\EXAMPLE-F\ex3_LCD501_Graphic\Debug\Resource.obj"
+Obj: "D:\unSPIDE\EXAMPLE-F\ex3_LCD501_Graphic\Debug\SPLC501User.obj"
+Obj: "D:\unSPIDE\EXAMPLE-F\ex3_LCD501_Graphic\Debug\main.obj"
+Obj: "D:\unSPIDE\EXAMPLE-F\ex3_LCD501_Graphic\Debug\SPLC501Driver_IO.obj"
+Obj: "D:\unSPIDE\EXAMPLE-F\ex3_LCD501_Graphic\Debug\DataOSforLCD.obj"
+Obj: "D:\unSPIDE\EXAMPLE-F\ex3_LCD501_Graphic\Debug\sunplus_pic.obj"
+Lib: "C:\Program Files (x86)\Generalplus\unSPIDE 3.0.13\library\CMacro\CMacro1016.lib"
+Output: "D:\unSPIDE\EXAMPLE-F\ex3_LCD501_Graphic\Debug\ex3_LCD501_Graphic.S37"
+;Locate: unSP_StartUp in "startupD.obj" at 8009 
+;Align: unSP_StartUp in "startupD.obj" with 0 
+;Locate: IRAM in "SPLC501User.obj" at 9937  linkat 5 
+;Align: IRAM in "SPLC501User.obj" with 0 
+;Locate: RAM in "DataOSforLCD.obj" at 1 
+;Align: RAM in "DataOSforLCD.obj" with 0 
+;Locate: CODE in "SPLC501User.obj" at 80E3 
+;Align: CODE in "SPLC501User.obj" with 0 
+;Locate: CODE in "main.obj" at 984A 
+;Align: CODE in "main.obj" with 0 
+;Locate: CODE in "SPLC501Driver_IO.obj" at 9297 
+;Align: CODE in "SPLC501Driver_IO.obj" with 0 
+;Locate: CODE in "DataOSforLCD.obj" at 9784 
+;Align: CODE in "DataOSforLCD.obj" with 0 
+;Locate: CODE in "./lshiu1" of "CMacro1016.lib"  at 98F3 
+;Align: CODE in "./lshiu1" of "CMacro1016.lib"  with 0 
+;Locate: CODE in "./rshu1" of "CMacro1016.lib"  at 9915 
+;Align: CODE in "./rshu1" of "CMacro1016.lib"  with 0 
+;Locate: __sn_init_table at 8000 
