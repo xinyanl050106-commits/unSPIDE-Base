@@ -1,0 +1,14 @@
+Version: 3.0
+Options: m37
+Obj: "C:\Program Files (x86)\Generalplus\unSPIDE 3.0.13\startupcode\startupD.obj"
+Obj: "D:\unSPIDE\EXAMPLE-F\Base2\Debug\Resource.obj"
+Obj: "D:\unSPIDE\EXAMPLE-F\Base2\Debug\main.obj"
+Lib: "C:\Program Files (x86)\Generalplus\unSPIDE 3.0.13\library\CMacro\CMacro1016.lib"
+Output: "D:\unSPIDE\EXAMPLE-F\Base2\Debug\Base1.S37"
+;Locate: unSP_StartUp in "startupD.obj" at 8009 
+;Align: unSP_StartUp in "startupD.obj" with 0 
+;Locate: CODE in "main.obj" at 8030 
+;Align: CODE in "main.obj" with 0 
+;Locate: CODE in "./blockcopy" of "CMacro1016.lib"  at 80DB 
+;Align: CODE in "./blockcopy" of "CMacro1016.lib"  with 0 
+;Locate: __sn_init_table at 8000 
